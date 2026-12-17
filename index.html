@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>БЖБ №5 · Математика · 5Ә — мұғалімге арналған нұсқа</title>
+<style>
+  :root{--ink:#1d2433;--muted:#5b6475;--line:#d5d9e0;--bg:#f4f5f7;--paper:#fff;--accent:#1f3a68;--soft:#e8edf5;--ok:#1e6b3a;--bad:#9b1c1c}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Times New Roman",Georgia,serif;font-size:18px;line-height:1.5}
+  main{max-width:900px;margin:0 auto;padding:16px 14px 60px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:20px 22px;margin:14px 0}
+  h1{font-size:26px;margin:0 0 2px}
+  h2{font-size:22px;margin:0 0 10px;color:var(--accent)}
+  h3{font-size:19px;margin:0}
+  .sub{color:var(--muted);margin:0 0 10px}
+  .meta{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:8px 0;margin-top:10px}
+  .meta div{margin:2px 0}.meta b{display:inline-block;min-width:120px}
+  nav{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
+  nav .in{max-width:900px;margin:0 auto;padding:8px 14px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+  nav a,nav button{font-family:inherit;font-size:15px;border:1px solid var(--accent);color:var(--accent);background:#fff;padding:5px 12px;border-radius:4px;text-decoration:none;cursor:pointer}
+  nav button{margin-left:auto;background:var(--accent);color:#fff}
+  table{width:100%;border-collapse:collapse;font-size:16px}
+  th,td{border:1px solid var(--line);padding:6px 8px;vertical-align:middle}
+  th{background:#f7f8fa;text-align:center}
+  td.c{text-align:center}
+  tr.total td{font-weight:bold;background:var(--soft)}
+  .q{border:1px solid var(--line);border-radius:6px;padding:14px 16px;margin:14px 0;background:#fff;page-break-inside:avoid}
+  .qh{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:8px;gap:10px}
+  .tag{font-size:14px;color:var(--muted);text-align:right}
+  .expr{font-size:21px;margin:6px 0}
+  .opts{display:grid;grid-template-columns:1fr 1fr;gap:4px 16px;margin:6px 0}
+  .opts .right{color:var(--ok);font-weight:bold}
+  .lbl{font-weight:bold;margin:10px 0 4px;color:var(--accent)}
+  .sol{background:#fafbfc;border-left:3px solid var(--accent);padding:8px 12px}
+  .sol p{margin:4px 0}
+  .ans{margin-top:8px;padding:6px 12px;background:#eef6f0;border:1px solid #cfe3d5;border-radius:4px}
+  .ans b{color:var(--ok)}
+  .err{font-size:16px;color:#5a3d00;background:#fff8e6;border:1px solid #f0e0b5;border-radius:4px;padding:6px 12px;margin-top:8px}
+  .desc{margin-top:8px}
+  .desc table td:last-child{width:70px;text-align:center}
+  .fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.15;margin:0 3px;font-size:.92em}
+  .fr>span:first-child{border-bottom:1.5px solid currentColor;padding:0 3px}
+  .fr>span:last-child{padding:0 3px}
+  .mx{white-space:nowrap}
+  ul.notes{margin:6px 0;padding-left:20px}
+  @media (max-width:560px){.opts{grid-template-columns:1fr}}
+  @media print{
+    body{background:#fff;font-size:14px}
+    nav{display:none}
+    .card{border:none;padding:0;margin:0 0 10px}
+    .variant{page-break-before:always}
+    .q{border-color:#bbb}
+  }
+</style>
+</head>
+<body>
+<nav><div class="in">
+  <a href="#info">Жалпы мәлімет</a>
+  <a href="#keys">Жауаптар кілті</a>
+  <a href="#crit">Критерийлер</a>
+  <a href="#v1">1-нұсқа: талдау</a>
+  <a href="#v2">2-нұсқа: талдау</a>
+  <button onclick="window.print()">Басып шығару</button>
+</div></nav>
+
+<main>
+  <section class="card" id="info">
+    <h1>БЖБ №5 — мұғалімге арналған нұсқа</h1>
+    <p class="sub">Жауаптар, шешімдер талдауы, бағалау критерийлері мен дескрипторлар</p>
+    <div class="meta">
+      <div><b>Пән:</b> Математика</div>
+      <div><b>Сынып:</b> 5Ә</div>
+      <div><b>Тақырып:</b> Жай бөлшектер мен аралас сандарды көбейту және бөлу. Өзара кері сандар</div>
+      <div><b>Оқу мақсаттары:</b> 5.1.2.21; 5.1.1.12; 5.1.2.22; 5.1.2.23</div>
+      <div><b>Уақыты:</b> 25 минут</div>
+      <div><b>Жалпы балл:</b> 11</div>
+      <div><b>Мұғалім:</b> математика пәнінің мұғалімі – Кунгозин Даулет Багдашұлы</div>
+    </div>
+    <p class="lbl">Оқу мақсаттары</p>
+    <ul class="notes">
+      <li><b>5.1.2.21</b> — жай бөлшектерді, аралас сандарды көбейтуді орындау;</li>
+      <li><b>5.1.1.12</b> — өзара кері сандар анықтамасын білу;</li>
+      <li><b>5.1.2.22</b> — берілген санға кері санды табу;</li>
+      <li><b>5.1.2.23</b> — жай бөлшектерді және аралас сандарды бөлуді орындау.</li>
+    </ul>
+    <p class="lbl">Тексеру ережелері (электронды тест)</p>
+    <ul class="notes">
+      <li>Сандық жауаптың кез келген тең жазылуы қабылданады: мысалы, <i>25/6</i>, <i>50/12</i>, <i>4 1/6</i> — бәрі дұрыс.</li>
+      <li>Тест бетін жасырған (вкладканы ауыстырған) жағдайда қорытынды балл 1 балға төмендетіледі (бір рет, жасыру санына қарамастан).</li>
+      <li>Уақыт біткенде жұмыс автоматты түрде тапсырылады.</li>
+    </ul>
+  </section>
+
+  <section class="card" id="keys">
+    <h2>Жауаптар кілті</h2>
+    <div id="keyTable"></div>
+  </section>
+
+  <section class="card" id="crit">
+    <h2>Бағалау критерийлері</h2>
+    <table>
+      <tr><th>Бағалау критерийі</th><th>Оқу мақсаты</th><th>Тапсырма №</th><th>Балл</th></tr>
+      <tr><td>Жай бөлшектер мен аралас сандарды көбейтуді орындайды</td><td class="c">5.1.2.21</td><td class="c">1, 2, 7а, 8</td><td class="c">4</td></tr>
+      <tr><td>Өзара кері сандардың анықтамасын біледі және берілген санға кері санды табады</td><td class="c">5.1.1.12<br>5.1.2.22</td><td class="c">3, 4</td><td class="c">2</td></tr>
+      <tr><td>Жай бөлшектер мен аралас сандарды бөлуді орындайды</td><td class="c">5.1.2.23</td><td class="c">5, 6, 7ә, 9а, 9ә</td><td class="c">5</td></tr>
+      <tr class="total"><td colspan="3">Барлығы</td><td class="c">11</td></tr>
+    </table>
+
+    <p class="lbl">Ойлау дағдыларының деңгейлері</p>
+    <table>
+      <tr><th>Деңгей</th><th>Тапсырма №</th><th>Балл</th></tr>
+      <tr><td>Білу және түсіну</td><td class="c">1, 3, 4</td><td class="c">3</td></tr>
+      <tr><td>Қолдану</td><td class="c">2, 5, 6, 7</td><td class="c">5</td></tr>
+      <tr><td>Жоғары деңгей дағдылары</td><td class="c">8, 9</td><td class="c">3</td></tr>
+      <tr class="total"><td colspan="2">Барлығы</td><td class="c">11</td></tr>
+    </table>
+
+    <p class="lbl">Дескрипторлар (екі нұсқаға ортақ)</p>
+    <table>
+      <tr><th>№</th><th>Дескриптор. Білім алушы:</th><th>Балл</th></tr>
+      <tr><td class="c">1</td><td>екі жай бөлшектің көбейтіндісін табады (дұрыс жауапты таңдайды)</td><td class="c">1</td></tr>
+      <tr><td class="c">2</td><td>аралас сандарды бұрыс бөлшекке айналдырып, көбейтіндісін табады</td><td class="c">1</td></tr>
+      <tr><td class="c">3</td><td>аралас санға кері санды табады</td><td class="c">1</td></tr>
+      <tr><td class="c">4</td><td>көбейтіндісі 1-ге тең болатын өзара кері сандар жұбын анықтайды</td><td class="c">1</td></tr>
+      <tr><td class="c">5</td><td>бөлгішке кері санға көбейту арқылы жай бөлшектерді бөледі</td><td class="c">1</td></tr>
+      <tr><td class="c">6</td><td>аралас сандарды бөледі</td><td class="c">1</td></tr>
+      <tr><td class="c" rowspan="2">7</td><td>жақша ішіндегі аралас сандардың көбейтіндісін табады</td><td class="c">1</td></tr>
+      <tr><td>санды жай бөлшекке бөліп, өрнектің мәнін табады</td><td class="c">1</td></tr>
+      <tr><td class="c">8</td><td>мәтінді есептің шартына сәйкес аралас сандарды көбейтіп, жолды табады</td><td class="c">1</td></tr>
+      <tr><td class="c" rowspan="2">9</td><td>бөлу арқылы бөліктер санын табады</td><td class="c">1</td></tr>
+      <tr><td>қалған бөліктер санын анықтап, олардың жалпы ұзындығын табады</td><td class="c">1</td></tr>
+      <tr class="total"><td colspan="2">Барлығы</td><td class="c">11</td></tr>
+    </table>
+  </section>
+
+  <section class="card variant" id="v1"><h2>1-нұсқа: шешімдер талдауы</h2><div id="v1q"></div></section>
+  <section class="card variant" id="v2"><h2>2-нұсқа: шешімдер талдауы</h2><div id="v2q"></div></section>
+</main>
+
+<script>
+const F = (n,d) => `<span class="fr"><span>${n}</span><span>${d}</span></span>`;
+const M = (w,n,d) => `<span class="mx">${w}${F(n,d)}</span>`;
+const LET = ['A','B','C','D'];
+
+const GOAL = {1:'5.1.2.21',2:'5.1.2.21',3:'5.1.2.22',4:'5.1.1.12',5:'5.1.2.23',6:'5.1.2.23',7:'5.1.2.21; 5.1.2.23',8:'5.1.2.21',9:'5.1.2.23'};
+const LEVEL = {1:'Білу және түсіну',2:'Қолдану',3:'Білу және түсіну',4:'Білу және түсіну',5:'Қолдану',6:'Қолдану',7:'Қолдану',8:'Жоғары деңгей',9:'Жоғары деңгей'};
+
+const V = {
+1: [
+ {pts:1, text:'Көбейтіндіні табыңыз:', expr:`${F(2,3)} · ${F(9,10)}`,
+  opts:[F(11,13),F(3,5),F(27,20),F(18,13)], c:1,
+  sol:[`${F(2,3)} · ${F(9,10)} = ${F('2 · 9','3 · 10')} = ${F(18,30)} = ${F(3,5)}`],
+  ans:`B) ${F(3,5)}`,
+  err:`A) ${F(11,13)} — алымдары мен бөлімдері қосылған; C) ${F(27,20)} — көбейтудің орнына бөлу орындалған; D) ${F(18,13)} — алымдары көбейтіліп, бөлімдері қосылған.`,
+  desc:[['екі жай бөлшектің көбейтіндісін табады',1]]},
+ {pts:1, text:'Көбейтіндіні табыңыз:', expr:`${M(2,1,4)} · ${M(1,1,3)}`,
+  sol:[`Аралас сандарды бұрыс бөлшекке айналдырамыз: ${M(2,1,4)} = ${F(9,4)}, ${M(1,1,3)} = ${F(4,3)}.`,
+       `${F(9,4)} · ${F(4,3)} = ${F('9 · 4','4 · 3')} = ${F(36,12)} = 3`],
+  ans:'3', err:`Жиі қате: бүтін және бөлшек бөліктерін бөлек көбейту (2 · 1 = 2, ${F(1,4)} · ${F(1,3)} = ${F(1,12)} → ${M(2,1,12)}).`,
+  desc:[['аралас сандарды бұрыс бөлшекке айналдырып, көбейтіндісін табады',1]]},
+ {pts:1, text:'Берілген санға кері санды табыңыз:', expr:`${M(2,3,5)}`,
+  sol:[`${M(2,3,5)} = ${F(13,5)}. Кері сан — алымы мен бөлімі орын ауыстырған бөлшек: ${F(5,13)}.`,
+       `Тексеру: ${F(13,5)} · ${F(5,13)} = 1.`],
+  ans:F(5,13), err:`Жиі қате: аралас санды бұрыс бөлшекке айналдырмай, тек бөлшек бөлігін аудару (${M(2,5,3)} немесе ${F(5,3)}).`,
+  desc:[['аралас санға кері санды табады',1]]},
+ {pts:1, text:'Өзара кері сандар жұбын көрсетіңіз.',
+  opts:[`${M(1,2,3)} және ${F(2,3)}`,`${F(4,7)} және ${F(7,11)}`,`${M(1,2,3)} және ${F(3,5)}`,'2 және 0,2'], c:2,
+  sol:[`Көбейтіндісі 1-ге тең екі сан өзара кері сандар деп аталады.`,
+       `${M(1,2,3)} = ${F(5,3)}; ${F(5,3)} · ${F(3,5)} = 1 — өзара кері.`,
+       `Басқалары: ${F(5,3)} · ${F(2,3)} = ${F(10,9)}; ${F(4,7)} · ${F(7,11)} = ${F(4,11)}; 2 · 0,2 = 0,4.`],
+  ans:`C) ${M(1,2,3)} және ${F(3,5)}`,
+  desc:[['көбейтіндісі 1-ге тең болатын өзара кері сандар жұбын анықтайды',1]]},
+ {pts:1, text:'Бөліндіні табыңыз:', expr:`${F(5,6)} : ${F(10,9)}`,
+  sol:[`Бөлгішке кері санға көбейтеміз: ${F(5,6)} : ${F(10,9)} = ${F(5,6)} · ${F(9,10)} = ${F('5 · 9','6 · 10')} = ${F(45,60)} = ${F(3,4)}`],
+  ans:F(3,4), err:`Жиі қате: бөлінгішті аудару (${F(6,5)} · ${F(10,9)} = ${F(4,3)}).`,
+  desc:[['бөлгішке кері санға көбейту арқылы жай бөлшектерді бөледі',1]]},
+ {pts:1, text:'Бөліндіні табыңыз:', expr:`${M(3,1,3)} : ${M(1,1,9)}`,
+  sol:[`${M(3,1,3)} = ${F(10,3)}, ${M(1,1,9)} = ${F(10,9)}.`,
+       `${F(10,3)} : ${F(10,9)} = ${F(10,3)} · ${F(9,10)} = ${F(90,30)} = 3`],
+  ans:'3', desc:[['аралас сандарды бөледі',1]]},
+ {pts:2, text:'Өрнектің мәнін табыңыз:', expr:`(${M(1,1,2)} · ${M(2,2,3)}) : ${F(4,5)}`,
+  sol:[`а) ${M(1,1,2)} · ${M(2,2,3)} = ${F(3,2)} · ${F(8,3)} = ${F(24,6)} = 4`,
+       `ә) 4 : ${F(4,5)} = 4 · ${F(5,4)} = ${F(20,4)} = 5`],
+  ans:'а) 4; ә) 5',
+  desc:[['жақша ішіндегі аралас сандардың көбейтіндісін табады',1],['санды жай бөлшекке бөліп, өрнектің мәнін табады',1]]},
+ {pts:1, text:`Велосипедші 1 сағатта ${M(12,1,2)} км жол жүреді. Ол ${M(2,2,5)} сағатта неше километр жол жүреді?`,
+  sol:[`Жол = жылдамдық · уақыт.`,
+       `${M(12,1,2)} · ${M(2,2,5)} = ${F(25,2)} · ${F(12,5)} = ${F(300,10)} = 30 (км)`],
+  ans:'30 км', desc:[['есептің шартына сәйкес аралас сандарды көбейтіп, жолды табады',1]]},
+ {pts:2, text:`Ұзындығы ${M(7,1,2)} м арқанды әрқайсысының ұзындығы ${F(5,6)} м болатын тең бөліктерге бөлді. а) Неше бөлік шықты? ә) Оның 4 бөлігі пайдаланылды. Қалған бөліктердің жалпы ұзындығы неше метр?`,
+  sol:[`а) ${M(7,1,2)} : ${F(5,6)} = ${F(15,2)} · ${F(6,5)} = ${F(90,10)} = 9 (бөлік)`,
+       `ә) 9 − 4 = 5 (бөлік қалды); 5 · ${F(5,6)} = ${F(25,6)} = ${M(4,1,6)} (м)`,
+       `<i>Басқа тәсіл:</i> ${M(7,1,2)} − 4 · ${F(5,6)} = ${F(15,2)} − ${F(10,3)} = ${F(45,6)} − ${F(20,6)} = ${F(25,6)} = ${M(4,1,6)} (м)`],
+  ans:`а) 9 бөлік; ә) ${M(4,1,6)} м (${F(25,6)} м)`,
+  desc:[['бөлу арқылы бөліктер санын табады',1],['қалған бөліктер санын анықтап, олардың жалпы ұзындығын табады',1]]}
+],
+2: [
+ {pts:1, text:'Көбейтіндіні табыңыз:', expr:`${F(3,4)} · ${F(8,15)}`,
+  opts:[F(11,19),F(45,32),F(2,5),F(24,19)], c:2,
+  sol:[`${F(3,4)} · ${F(8,15)} = ${F('3 · 8','4 · 15')} = ${F(24,60)} = ${F(2,5)}`],
+  ans:`C) ${F(2,5)}`,
+  err:`A) ${F(11,19)} — алымдары мен бөлімдері қосылған; B) ${F(45,32)} — көбейтудің орнына бөлу орындалған; D) ${F(24,19)} — алымдары көбейтіліп, бөлімдері қосылған.`,
+  desc:[['екі жай бөлшектің көбейтіндісін табады',1]]},
+ {pts:1, text:'Көбейтіндіні табыңыз:', expr:`${M(3,1,3)} · ${M(1,1,5)}`,
+  sol:[`${M(3,1,3)} = ${F(10,3)}, ${M(1,1,5)} = ${F(6,5)}.`,
+       `${F(10,3)} · ${F(6,5)} = ${F(60,15)} = 4`],
+  ans:'4', err:`Жиі қате: бүтін және бөлшек бөліктерін бөлек көбейту (3 · 1 = 3, ${F(1,3)} · ${F(1,5)} = ${F(1,15)} → ${M(3,1,15)}).`,
+  desc:[['аралас сандарды бұрыс бөлшекке айналдырып, көбейтіндісін табады',1]]},
+ {pts:1, text:'Берілген санға кері санды табыңыз:', expr:`${M(3,2,7)}`,
+  sol:[`${M(3,2,7)} = ${F(23,7)}. Кері сан: ${F(7,23)}.`, `Тексеру: ${F(23,7)} · ${F(7,23)} = 1.`],
+  ans:F(7,23), err:`Жиі қате: тек бөлшек бөлігін аудару (${M(3,7,2)} немесе ${F(7,2)}).`,
+  desc:[['аралас санға кері санды табады',1]]},
+ {pts:1, text:'Өзара кері сандар жұбын көрсетіңіз.',
+  opts:[`${F(5,8)} және ${F(8,13)}`,'3 және 0,3',`${M(2,1,4)} және ${F(1,4)}`,`${M(2,1,4)} және ${F(4,9)}`], c:3,
+  sol:[`${M(2,1,4)} = ${F(9,4)}; ${F(9,4)} · ${F(4,9)} = 1 — өзара кері.`,
+       `Басқалары: ${F(5,8)} · ${F(8,13)} = ${F(5,13)}; 3 · 0,3 = 0,9; ${F(9,4)} · ${F(1,4)} = ${F(9,16)}.`],
+  ans:`D) ${M(2,1,4)} және ${F(4,9)}`,
+  desc:[['көбейтіндісі 1-ге тең болатын өзара кері сандар жұбын анықтайды',1]]},
+ {pts:1, text:'Бөліндіні табыңыз:', expr:`${F(7,8)} : ${F(14,15)}`,
+  sol:[`${F(7,8)} : ${F(14,15)} = ${F(7,8)} · ${F(15,14)} = ${F('7 · 15','8 · 14')} = ${F(105,112)} = ${F(15,16)}`],
+  ans:F(15,16), err:`Жиі қате: бөлінгішті аудару (${F(8,7)} · ${F(14,15)} = ${F(16,15)}).`,
+  desc:[['бөлгішке кері санға көбейту арқылы жай бөлшектерді бөледі',1]]},
+ {pts:1, text:'Бөліндіні табыңыз:', expr:`${M(4,1,2)} : ${M(1,1,8)}`,
+  sol:[`${M(4,1,2)} = ${F(9,2)}, ${M(1,1,8)} = ${F(9,8)}.`,
+       `${F(9,2)} : ${F(9,8)} = ${F(9,2)} · ${F(8,9)} = ${F(72,18)} = 4`],
+  ans:'4', desc:[['аралас сандарды бөледі',1]]},
+ {pts:2, text:'Өрнектің мәнін табыңыз:', expr:`(${M(1,1,4)} · ${M(3,1,5)}) : ${F(2,3)}`,
+  sol:[`а) ${M(1,1,4)} · ${M(3,1,5)} = ${F(5,4)} · ${F(16,5)} = ${F(80,20)} = 4`,
+       `ә) 4 : ${F(2,3)} = 4 · ${F(3,2)} = ${F(12,2)} = 6`],
+  ans:'а) 4; ә) 6',
+  desc:[['жақша ішіндегі аралас сандардың көбейтіндісін табады',1],['санды жай бөлшекке бөліп, өрнектің мәнін табады',1]]},
+ {pts:1, text:`Жаяу адам 1 сағатта ${M(4,1,2)} км жол жүреді. Ол ${M(2,2,3)} сағатта неше километр жол жүреді?`,
+  sol:[`Жол = жылдамдық · уақыт.`, `${M(4,1,2)} · ${M(2,2,3)} = ${F(9,2)} · ${F(8,3)} = ${F(72,6)} = 12 (км)`],
+  ans:'12 км', desc:[['есептің шартына сәйкес аралас сандарды көбейтіп, жолды табады',1]]},
+ {pts:2, text:`Ұзындығы ${M(8,3,4)} м лентаны әрқайсысының ұзындығы ${F(7,8)} м болатын тең бөліктерге бөлді. а) Неше бөлік шықты? ә) Оның 3 бөлігі пайдаланылды. Қалған бөліктердің жалпы ұзындығы неше метр?`,
+  sol:[`а) ${M(8,3,4)} : ${F(7,8)} = ${F(35,4)} · ${F(8,7)} = ${F(280,28)} = 10 (бөлік)`,
+       `ә) 10 − 3 = 7 (бөлік қалды); 7 · ${F(7,8)} = ${F(49,8)} = ${M(6,1,8)} (м)`,
+       `<i>Басқа тәсіл:</i> ${M(8,3,4)} − 3 · ${F(7,8)} = ${F(70,8)} − ${F(21,8)} = ${F(49,8)} = ${M(6,1,8)} (м)`],
+  ans:`а) 10 бөлік; ә) ${M(6,1,8)} м (${F(49,8)} м)`,
+  desc:[['бөлу арқылы бөліктер санын табады',1],['қалған бөліктер санын анықтап, олардың жалпы ұзындығын табады',1]]}
+]};
+
+function render(v){
+  return V[v].map((q,i) => {
+    const n = i+1;
+    const opts = q.opts ? `<div class="opts">${q.opts.map((o,k)=>`<div class="${k===q.c?'right':''}">${LET[k]}) ${o}${k===q.c?' ✓':''}</div>`).join('')}</div>` : '';
+    return `<div class="q">
+      <div class="qh"><h3>${n}-тапсырма · ${q.pts} балл</h3><div class="tag">${GOAL[n]} · ${LEVEL[n]}</div></div>
+      <div>${q.text}</div>
+      ${q.expr ? `<div class="expr">${q.expr}</div>` : ''}
+      ${opts}
+      <div class="lbl">Шешуі</div>
+      <div class="sol">${q.sol.map(s=>`<p>${s}</p>`).join('')}</div>
+      <div class="ans">Жауабы: <b>${q.ans}</b></div>
+      ${q.err ? `<div class="err"><b>Типтік қателер:</b> ${q.err}</div>` : ''}
+      <div class="desc"><table><tr><th>Дескриптор. Білім алушы:</th><th>Балл</th></tr>
+        ${q.desc.map(d=>`<tr><td>${d[0]}</td><td>${d[1]}</td></tr>`).join('')}</table></div>
+    </div>`;
+  }).join('') + `<p style="text-align:right;font-weight:bold;margin-top:8px">Барлығы: 11 балл</p>`;
+}
+document.getElementById('v1q').innerHTML = render(1);
+document.getElementById('v2q').innerHTML = render(2);
+
+document.getElementById('keyTable').innerHTML = `<table>
+  <tr><th>№</th><th>Балл</th><th>1-нұсқа</th><th>2-нұсқа</th></tr>
+  ${V[1].map((q,i)=>`<tr><td class="c">${i+1}</td><td class="c">${q.pts}</td><td class="c">${q.ans}</td><td class="c">${V[2][i].ans}</td></tr>`).join('')}
+  <tr class="total"><td colspan="2" class="c">11 балл</td><td></td><td></td></tr>
+</table>`;
+</script>
+</body>
+</html>
